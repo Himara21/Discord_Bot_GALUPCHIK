@@ -357,9 +357,9 @@ async def FAST_AI(result):
 #    	return res.message.content[0].text
 #    num = 3
 #    API_KEYS = itertools.cycle([
-#            "dWCst7uqtYW3xgL1BYTdZkl8XzcgC2iWNNCGwHtr",
-#            "XeoO2sBq1z8oUWcx9lLU8IxXOIJHRH6yCy8Bueh2",
-#            "test2"
+#            "",
+#            "",
+#            ""
 #    ])
 #    for pop in range(num):
 #        api = next(API_KEYS)
@@ -399,7 +399,7 @@ async def FAST_AI(result):
 #                return str(answer)[:1900]
 #    client = openai.OpenAI(
 #        base_url="https://openrouter.ai/api/v1",
-#        api_key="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"
+#        api_key=""
 #    )
 #    response = client.chat.completions.create(
 #        model="nex-agi/deepseek-v3.1-nex-n1:free",
@@ -1140,5 +1140,6 @@ async def shop(Interaction: discord.Interaction):
     await Interaction.response.send_message(f"Balance: **{money[0]}**<:money:1441479155068829856>\n\nЧто купите?", view=ShopingMenu(), ephemeral=True)
     
 #----------------------------------------------------------------------------
+
 
 bot.run("")
